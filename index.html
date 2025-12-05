@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neoo Bites - Kotak Saran Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <h1>Neoo Bites</h1>
+            <p>Kotak Saran Digital</p>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container" id="main-container">
+        <!-- Chat Header -->
+        <header class="chat-header">
+            <div class="brand-info">
+                <div class="logo-circle"></div>
+                <div>
+                    <h1>Neoo Bites</h1>
+                    <p class="subtitle">Kotak Saran Digital</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Online</span>
+            </div>
+        </header>
+
+        <!-- Chat Messages -->
+        <main class="chat-container" id="chat-container">
+            <!-- Messages akan ditambahkan secara dinamis -->
+        </main>
+
+        <!-- Progress Indicator -->
+        <div class="progress-indicator" id="progress-indicator">
+            <div class="progress-step active" data-step="1"></div>
+            <div class="progress-step" data-step="2"></div>
+            <div class="progress-step" data-step="3"></div>
+            <div class="progress-step" data-step="4"></div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typing-indicator">
+            <div class="typing-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>AI sedang mengetik...</p>
+        </div>
+
+        <!-- Input Area -->
+        <footer class="input-container">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="message-input" 
+                    placeholder="Tulis masukan Anda..." 
+                    maxlength="500"
+                    autocomplete="off"
+                    enterkeyhint="send"
+                >
+                <button id="send-button" class="send-button" aria-label="Kirim pesan" disabled>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <p class="input-hint">Masukan Anda akan membantu kami meningkatkan layanan</p>
+        </footer>
+
+        <!-- Status Indicators -->
+        <div class="save-indicator" id="save-indicator">
+            ✓ Data tersimpan
+        </div>
+
+        <div class="offline-indicator" id="offline-indicator">
+            ⚡ Mode offline
+        </div>
+
+        <!-- Success Notification -->
+        <div class="notification" id="success-notification">
+            <p>Terima kasih. Saran Anda sudah kami terima.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

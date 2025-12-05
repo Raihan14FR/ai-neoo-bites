@@ -1,0 +1,22 @@
+{
+    "name": "Neoo Bites - Kotak Saran Digital",
+    "short_name": "Neoo Bites",
+    "description": "Kotak saran digital untuk memberikan masukan tentang produk dan layanan Neoo Bites",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#FF6FB1",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/732/732217.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/732/732217.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
